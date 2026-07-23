@@ -16,8 +16,15 @@
 
 * 🎓 Currently pursuing a **BS in Software Engineering (2023 - 2027)** at Islamia College Peshawar.
 * 🧠 Passionate and deeply focused on **Data Science, Data Analysis, Machine Learning (ML), Deep Learning (DL), NLP, and Agentic AI**.
-* 🚀 Always eager to explore cutting-edge AI architectures and implement scalable data solutions.
 * 📫 Reach out to me directly at: **uahmaddatascientist@gmail.com**
+
+---
+
+### 🌟 Domain Expertise & Core Focus
+
+* **Agentic AI & NLP Pipelines:** Developing automated decision-support assistants utilizing Retrieval-Augmented Generation (RAG) hybrid retrieval workflows. Experienced in integrating vector databases (like FAISS) and specialized models (such as PubMedBERT) with Large Language Models (e.g., Llama 3.1 8B) alongside rule-based safety validation loops.
+* **Deep Learning & Computer Vision:** Designing ultra-efficient, low-parameter temporal convolutional networks (like NanoTCN) for video anomaly detection. Skilled in customizing spatial and channel attention mechanisms—including Multi-Scale Lesion Attention (MSLA)—and implementing feature-wise linear modulation for advanced visual frameworks.
+* **Applied Data Analysis:** Strong foundation in extracting actionable insights from real-world datasets. Experienced in evaluating physical retail layouts and analyzing transaction datasets (honed during a professional internship at Quantium International) to drive data-informed strategies.
 
 ---
 
@@ -61,18 +68,6 @@
 </p>
 
 ---
-
-### 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=Usman-Ahmad1&theme=dark&hide_border=false&include_all_commits=true&count_private=true" alt="Usman's GitHub Stats" />
-  <br/><br/>
-  <img src="https://streak-stats.demolab.com/?user=Usman-Ahmad1&theme=dark&hide_border=false" alt="Usman's GitHub Streak" />
-  <br/><br/>
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Usman-Ahmad1&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="Usman's Top Languages" />
-</div>
-
-<br/>
 
 <div align="center">
   <a href="https://visitcount.itsvg.in">
